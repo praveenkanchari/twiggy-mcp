@@ -1,0 +1,52 @@
+services:
+  - type: web
+    name: twiggy-api
+    runtime: docker
+    plan: starter
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    autoDeploy: true
+
+    disk:
+      name: twiggy-data
+      mountPath: /var/data
+      sizeGB: 1
+
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+
+      - key: DATA_DIR
+        value: /var/data
+
+      - key: DATABASE_URL
+        value: sqlite:////var/data/twiggy.db
+
+      - key: MCP_SERVER_URL
+        value: http://127.0.0.1:10000/mcp/
+
+      - key: LLM_PROVIDER
+        value: gemini
+
+      - key: GEMINI_MODEL
+        value: gemini-3.1-flash-lite
+
+      - key: GEMINI_API_KEY
+        sync: false
+
+      - key: JWT_SECRET
+        generateValue: true
+
+      - key: JWT_EXP_SECONDS
+        value: "86400"
+
+      - key: HIGH_VALUE_THRESHOLD
+        value: "2000"
+
+      - key: ORDER_CONFIRMATION_EXPIRY_SECONDS
+        value: "300"
+
+      - key: CORS_ORIGINS
+        sync: false

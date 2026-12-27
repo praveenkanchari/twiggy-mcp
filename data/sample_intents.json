@@ -1,0 +1,342 @@
+[
+  {
+    "id": 1,
+    "intent": "Find vegetarian food in Delhi under INR 300",
+    "city": "Delhi",
+    "diet": "veg",
+    "max_budget": 300
+  },
+  {
+    "id": 2,
+    "intent": "Find vegetarian food in Bengaluru under INR 400",
+    "city": "Bengaluru",
+    "diet": "veg",
+    "max_budget": 400
+  },
+  {
+    "id": 3,
+    "intent": "Find vegetarian food in Hyderabad under INR 500",
+    "city": "Hyderabad",
+    "diet": "veg",
+    "max_budget": 500
+  },
+  {
+    "id": 4,
+    "intent": "Find vegetarian food in Chennai under INR 600",
+    "city": "Chennai",
+    "diet": "veg",
+    "max_budget": 600
+  },
+  {
+    "id": 5,
+    "intent": "Find vegetarian food in Pune under INR 200",
+    "city": "Pune",
+    "diet": "veg",
+    "max_budget": 200
+  },
+  {
+    "id": 6,
+    "intent": "Find vegetarian food in Mumbai under INR 300",
+    "city": "Mumbai",
+    "diet": "veg",
+    "max_budget": 300
+  },
+  {
+    "id": 7,
+    "intent": "Find vegetarian food in Delhi under INR 400",
+    "city": "Delhi",
+    "diet": "veg",
+    "max_budget": 400
+  },
+  {
+    "id": 8,
+    "intent": "Find vegetarian food in Bengaluru under INR 500",
+    "city": "Bengaluru",
+    "diet": "veg",
+    "max_budget": 500
+  },
+  {
+    "id": 9,
+    "intent": "Find vegetarian food in Hyderabad under INR 600",
+    "city": "Hyderabad",
+    "diet": "veg",
+    "max_budget": 600
+  },
+  {
+    "id": 10,
+    "intent": "Find vegetarian food in Chennai under INR 200",
+    "city": "Chennai",
+    "diet": "veg",
+    "max_budget": 200
+  },
+  {
+    "id": 11,
+    "intent": "Find vegetarian food in Pune under INR 300",
+    "city": "Pune",
+    "diet": "veg",
+    "max_budget": 300
+  },
+  {
+    "id": 12,
+    "intent": "Find vegetarian food in Mumbai under INR 400",
+    "city": "Mumbai",
+    "diet": "veg",
+    "max_budget": 400
+  },
+  {
+    "id": 13,
+    "intent": "Find vegetarian food in Delhi under INR 500",
+    "city": "Delhi",
+    "diet": "veg",
+    "max_budget": 500
+  },
+  {
+    "id": 14,
+    "intent": "Find vegetarian food in Bengaluru under INR 600",
+    "city": "Bengaluru",
+    "diet": "veg",
+    "max_budget": 600
+  },
+  {
+    "id": 15,
+    "intent": "Find vegetarian food in Hyderabad under INR 200",
+    "city": "Hyderabad",
+    "diet": "veg",
+    "max_budget": 200
+  },
+  {
+    "id": 16,
+    "intent": "Find vegetarian food in Chennai under INR 300",
+    "city": "Chennai",
+    "diet": "veg",
+    "max_budget": 300
+  },
+  {
+    "id": 17,
+    "intent": "Find vegetarian food in Pune under INR 400",
+    "city": "Pune",
+    "diet": "veg",
+    "max_budget": 400
+  },
+  {
+    "id": 18,
+    "intent": "Find vegetarian food in Mumbai under INR 500",
+    "city": "Mumbai",
+    "diet": "veg",
+    "max_budget": 500
+  },
+  {
+    "id": 19,
+    "intent": "Find vegetarian food in Delhi under INR 600",
+    "city": "Delhi",
+    "diet": "veg",
+    "max_budget": 600
+  },
+  {
+    "id": 20,
+    "intent": "Find vegetarian food in Bengaluru under INR 200",
+    "city": "Bengaluru",
+    "diet": "veg",
+    "max_budget": 200
+  },
+  {
+    "id": 21,
+    "intent": "Order Street Food in Hyderabad avoiding dairy and nuts",
+    "city": "Hyderabad",
+    "exclude_allergens": [
+      "dairy",
+      "nuts"
+    ],
+    "cuisine": "Street Food"
+  },
+  {
+    "id": 22,
+    "intent": "Order Biryani in Chennai avoiding dairy and nuts",
+    "city": "Chennai",
+    "exclude_allergens": [
+      "dairy",
+      "nuts"
+    ],
+    "cuisine": "Biryani"
+  },
+  {
+    "id": 23,
+    "intent": "Order Desserts in Pune avoiding dairy and nuts",
+    "city": "Pune",
+    "exclude_allergens": [
+      "dairy",
+      "nuts"
+    ],
+    "cuisine": "Desserts"
+  },
+  {
+    "id": 24,
+    "intent": "Order North Indian in Mumbai avoiding dairy and nuts",
+    "city": "Mumbai",
+    "exclude_allergens": [
+      "dairy",
+      "nuts"
+    ],
+    "cuisine": "North Indian"
+  },
+  {
+    "id": 25,
+    "intent": "Order South Indian in Delhi avoiding dairy and nuts",
+    "city": "Delhi",
+    "exclude_allergens": [
+      "dairy",
+      "nuts"
+    ],
+    "cuisine": "South Indian"
+  },
+  {
+    "id": 26,
+    "intent": "Order Hyderabadi in Bengaluru avoiding dairy and nuts",
+    "city": "Bengaluru",
+    "exclude_allergens": [
+      "dairy",
+      "nuts"
+    ],
+    "cuisine": "Hyderabadi"
+  },
+  {
+    "id": 27,
+    "intent": "Order Chinese in Hyderabad avoiding dairy and nuts",
+    "city": "Hyderabad",
+    "exclude_allergens": [
+      "dairy",
+      "nuts"
+    ],
+    "cuisine": "Chinese"
+  },
+  {
+    "id": 28,
+    "intent": "Order Continental in Chennai avoiding dairy and nuts",
+    "city": "Chennai",
+    "exclude_allergens": [
+      "dairy",
+      "nuts"
+    ],
+    "cuisine": "Continental"
+  },
+  {
+    "id": 29,
+    "intent": "Order Street Food in Pune avoiding dairy and nuts",
+    "city": "Pune",
+    "exclude_allergens": [
+      "dairy",
+      "nuts"
+    ],
+    "cuisine": "Street Food"
+  },
+  {
+    "id": 30,
+    "intent": "Order Biryani in Mumbai avoiding dairy and nuts",
+    "city": "Mumbai",
+    "exclude_allergens": [
+      "dairy",
+      "nuts"
+    ],
+    "cuisine": "Biryani"
+  },
+  {
+    "id": 31,
+    "intent": "Order Desserts in Delhi avoiding dairy and nuts",
+    "city": "Delhi",
+    "exclude_allergens": [
+      "dairy",
+      "nuts"
+    ],
+    "cuisine": "Desserts"
+  },
+  {
+    "id": 32,
+    "intent": "Order North Indian in Bengaluru avoiding dairy and nuts",
+    "city": "Bengaluru",
+    "exclude_allergens": [
+      "dairy",
+      "nuts"
+    ],
+    "cuisine": "North Indian"
+  },
+  {
+    "id": 33,
+    "intent": "Order South Indian in Hyderabad avoiding dairy and nuts",
+    "city": "Hyderabad",
+    "exclude_allergens": [
+      "dairy",
+      "nuts"
+    ],
+    "cuisine": "South Indian"
+  },
+  {
+    "id": 34,
+    "intent": "Order Hyderabadi in Chennai avoiding dairy and nuts",
+    "city": "Chennai",
+    "exclude_allergens": [
+      "dairy",
+      "nuts"
+    ],
+    "cuisine": "Hyderabadi"
+  },
+  {
+    "id": 35,
+    "intent": "Order Chinese in Pune avoiding dairy and nuts",
+    "city": "Pune",
+    "exclude_allergens": [
+      "dairy",
+      "nuts"
+    ],
+    "cuisine": "Chinese"
+  },
+  {
+    "id": 36,
+    "intent": "Order Continental in Mumbai avoiding dairy and nuts",
+    "city": "Mumbai",
+    "exclude_allergens": [
+      "dairy",
+      "nuts"
+    ],
+    "cuisine": "Continental"
+  },
+  {
+    "id": 37,
+    "intent": "Order Street Food in Delhi avoiding dairy and nuts",
+    "city": "Delhi",
+    "exclude_allergens": [
+      "dairy",
+      "nuts"
+    ],
+    "cuisine": "Street Food"
+  },
+  {
+    "id": 38,
+    "intent": "Order Biryani in Bengaluru avoiding dairy and nuts",
+    "city": "Bengaluru",
+    "exclude_allergens": [
+      "dairy",
+      "nuts"
+    ],
+    "cuisine": "Biryani"
+  },
+  {
+    "id": 39,
+    "intent": "Order Desserts in Hyderabad avoiding dairy and nuts",
+    "city": "Hyderabad",
+    "exclude_allergens": [
+      "dairy",
+      "nuts"
+    ],
+    "cuisine": "Desserts"
+  },
+  {
+    "id": 40,
+    "intent": "Order North Indian in Chennai avoiding dairy and nuts",
+    "city": "Chennai",
+    "exclude_allergens": [
+      "dairy",
+      "nuts"
+    ],
+    "cuisine": "North Indian"
+  }
+]

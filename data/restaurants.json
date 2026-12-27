@@ -1,0 +1,1082 @@
+[
+  {
+    "id": "rest_001",
+    "name": "Mumbai North Indian House #1",
+    "city": "Mumbai",
+    "cuisine": "North Indian",
+    "rating": 4.4,
+    "delivery_time_mins": 20,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_002",
+    "name": "Mumbai South Indian House #2",
+    "city": "Mumbai",
+    "cuisine": "South Indian",
+    "rating": 4.7,
+    "delivery_time_mins": 20,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_003",
+    "name": "Mumbai Hyderabadi House #3",
+    "city": "Mumbai",
+    "cuisine": "Hyderabadi",
+    "rating": 4.8,
+    "delivery_time_mins": 31,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_004",
+    "name": "Mumbai Chinese House #4",
+    "city": "Mumbai",
+    "cuisine": "Chinese",
+    "rating": 4.1,
+    "delivery_time_mins": 49,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_005",
+    "name": "Mumbai Continental House #5",
+    "city": "Mumbai",
+    "cuisine": "Continental",
+    "rating": 4.2,
+    "delivery_time_mins": 38,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_006",
+    "name": "Mumbai Street Food House #6",
+    "city": "Mumbai",
+    "cuisine": "Street Food",
+    "rating": 4.6,
+    "delivery_time_mins": 44,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_007",
+    "name": "Mumbai Biryani House #7",
+    "city": "Mumbai",
+    "cuisine": "Biryani",
+    "rating": 4.2,
+    "delivery_time_mins": 23,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_008",
+    "name": "Mumbai Desserts House #8",
+    "city": "Mumbai",
+    "cuisine": "Desserts",
+    "rating": 4.9,
+    "delivery_time_mins": 40,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_009",
+    "name": "Mumbai North Indian House #9",
+    "city": "Mumbai",
+    "cuisine": "North Indian",
+    "rating": 3.9,
+    "delivery_time_mins": 41,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_010",
+    "name": "Mumbai South Indian House #10",
+    "city": "Mumbai",
+    "cuisine": "South Indian",
+    "rating": 3.8,
+    "delivery_time_mins": 37,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_011",
+    "name": "Mumbai Hyderabadi House #11",
+    "city": "Mumbai",
+    "cuisine": "Hyderabadi",
+    "rating": 3.6,
+    "delivery_time_mins": 32,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_012",
+    "name": "Mumbai Chinese House #12",
+    "city": "Mumbai",
+    "cuisine": "Chinese",
+    "rating": 4.7,
+    "delivery_time_mins": 22,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_013",
+    "name": "Mumbai Continental House #13",
+    "city": "Mumbai",
+    "cuisine": "Continental",
+    "rating": 4.2,
+    "delivery_time_mins": 49,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_014",
+    "name": "Mumbai Street Food House #14",
+    "city": "Mumbai",
+    "cuisine": "Street Food",
+    "rating": 4.0,
+    "delivery_time_mins": 41,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_015",
+    "name": "Mumbai Biryani House #15",
+    "city": "Mumbai",
+    "cuisine": "Biryani",
+    "rating": 4.4,
+    "delivery_time_mins": 28,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_016",
+    "name": "Mumbai Desserts House #16",
+    "city": "Mumbai",
+    "cuisine": "Desserts",
+    "rating": 4.1,
+    "delivery_time_mins": 37,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_017",
+    "name": "Mumbai North Indian House #17",
+    "city": "Mumbai",
+    "cuisine": "North Indian",
+    "rating": 3.6,
+    "delivery_time_mins": 26,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_018",
+    "name": "Mumbai South Indian House #18",
+    "city": "Mumbai",
+    "cuisine": "South Indian",
+    "rating": 3.8,
+    "delivery_time_mins": 48,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_019",
+    "name": "Mumbai Hyderabadi House #19",
+    "city": "Mumbai",
+    "cuisine": "Hyderabadi",
+    "rating": 3.8,
+    "delivery_time_mins": 41,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_020",
+    "name": "Mumbai Chinese House #20",
+    "city": "Mumbai",
+    "cuisine": "Chinese",
+    "rating": 4.5,
+    "delivery_time_mins": 39,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_021",
+    "name": "Delhi North Indian House #1",
+    "city": "Delhi",
+    "cuisine": "North Indian",
+    "rating": 4.6,
+    "delivery_time_mins": 27,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_022",
+    "name": "Delhi South Indian House #2",
+    "city": "Delhi",
+    "cuisine": "South Indian",
+    "rating": 4.7,
+    "delivery_time_mins": 28,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_023",
+    "name": "Delhi Hyderabadi House #3",
+    "city": "Delhi",
+    "cuisine": "Hyderabadi",
+    "rating": 4.2,
+    "delivery_time_mins": 21,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_024",
+    "name": "Delhi Chinese House #4",
+    "city": "Delhi",
+    "cuisine": "Chinese",
+    "rating": 4.5,
+    "delivery_time_mins": 45,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_025",
+    "name": "Delhi Continental House #5",
+    "city": "Delhi",
+    "cuisine": "Continental",
+    "rating": 4.0,
+    "delivery_time_mins": 50,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_026",
+    "name": "Delhi Street Food House #6",
+    "city": "Delhi",
+    "cuisine": "Street Food",
+    "rating": 4.6,
+    "delivery_time_mins": 25,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_027",
+    "name": "Delhi Biryani House #7",
+    "city": "Delhi",
+    "cuisine": "Biryani",
+    "rating": 4.2,
+    "delivery_time_mins": 31,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_028",
+    "name": "Delhi Desserts House #8",
+    "city": "Delhi",
+    "cuisine": "Desserts",
+    "rating": 4.0,
+    "delivery_time_mins": 34,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_029",
+    "name": "Delhi North Indian House #9",
+    "city": "Delhi",
+    "cuisine": "North Indian",
+    "rating": 4.2,
+    "delivery_time_mins": 44,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_030",
+    "name": "Delhi South Indian House #10",
+    "city": "Delhi",
+    "cuisine": "South Indian",
+    "rating": 3.9,
+    "delivery_time_mins": 43,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_031",
+    "name": "Delhi Hyderabadi House #11",
+    "city": "Delhi",
+    "cuisine": "Hyderabadi",
+    "rating": 4.9,
+    "delivery_time_mins": 37,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_032",
+    "name": "Delhi Chinese House #12",
+    "city": "Delhi",
+    "cuisine": "Chinese",
+    "rating": 4.7,
+    "delivery_time_mins": 50,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_033",
+    "name": "Delhi Continental House #13",
+    "city": "Delhi",
+    "cuisine": "Continental",
+    "rating": 3.9,
+    "delivery_time_mins": 41,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_034",
+    "name": "Delhi Street Food House #14",
+    "city": "Delhi",
+    "cuisine": "Street Food",
+    "rating": 3.7,
+    "delivery_time_mins": 27,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_035",
+    "name": "Delhi Biryani House #15",
+    "city": "Delhi",
+    "cuisine": "Biryani",
+    "rating": 4.4,
+    "delivery_time_mins": 20,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_036",
+    "name": "Delhi Desserts House #16",
+    "city": "Delhi",
+    "cuisine": "Desserts",
+    "rating": 4.0,
+    "delivery_time_mins": 42,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_037",
+    "name": "Delhi North Indian House #17",
+    "city": "Delhi",
+    "cuisine": "North Indian",
+    "rating": 4.6,
+    "delivery_time_mins": 26,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_038",
+    "name": "Delhi South Indian House #18",
+    "city": "Delhi",
+    "cuisine": "South Indian",
+    "rating": 4.3,
+    "delivery_time_mins": 28,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_039",
+    "name": "Delhi Hyderabadi House #19",
+    "city": "Delhi",
+    "cuisine": "Hyderabadi",
+    "rating": 4.2,
+    "delivery_time_mins": 35,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_040",
+    "name": "Delhi Chinese House #20",
+    "city": "Delhi",
+    "cuisine": "Chinese",
+    "rating": 4.7,
+    "delivery_time_mins": 47,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_041",
+    "name": "Bengaluru North Indian House #1",
+    "city": "Bengaluru",
+    "cuisine": "North Indian",
+    "rating": 3.9,
+    "delivery_time_mins": 41,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_042",
+    "name": "Bengaluru South Indian House #2",
+    "city": "Bengaluru",
+    "cuisine": "South Indian",
+    "rating": 3.7,
+    "delivery_time_mins": 47,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_043",
+    "name": "Bengaluru Hyderabadi House #3",
+    "city": "Bengaluru",
+    "cuisine": "Hyderabadi",
+    "rating": 3.9,
+    "delivery_time_mins": 32,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_044",
+    "name": "Bengaluru Chinese House #4",
+    "city": "Bengaluru",
+    "cuisine": "Chinese",
+    "rating": 4.5,
+    "delivery_time_mins": 43,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_045",
+    "name": "Bengaluru Continental House #5",
+    "city": "Bengaluru",
+    "cuisine": "Continental",
+    "rating": 4.8,
+    "delivery_time_mins": 50,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_046",
+    "name": "Bengaluru Street Food House #6",
+    "city": "Bengaluru",
+    "cuisine": "Street Food",
+    "rating": 4.2,
+    "delivery_time_mins": 39,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_047",
+    "name": "Bengaluru Biryani House #7",
+    "city": "Bengaluru",
+    "cuisine": "Biryani",
+    "rating": 4.6,
+    "delivery_time_mins": 24,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_048",
+    "name": "Bengaluru Desserts House #8",
+    "city": "Bengaluru",
+    "cuisine": "Desserts",
+    "rating": 4.4,
+    "delivery_time_mins": 39,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_049",
+    "name": "Bengaluru North Indian House #9",
+    "city": "Bengaluru",
+    "cuisine": "North Indian",
+    "rating": 3.8,
+    "delivery_time_mins": 31,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_050",
+    "name": "Bengaluru South Indian House #10",
+    "city": "Bengaluru",
+    "cuisine": "South Indian",
+    "rating": 4.2,
+    "delivery_time_mins": 50,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_051",
+    "name": "Bengaluru Hyderabadi House #11",
+    "city": "Bengaluru",
+    "cuisine": "Hyderabadi",
+    "rating": 4.3,
+    "delivery_time_mins": 33,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_052",
+    "name": "Bengaluru Chinese House #12",
+    "city": "Bengaluru",
+    "cuisine": "Chinese",
+    "rating": 3.7,
+    "delivery_time_mins": 43,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_053",
+    "name": "Bengaluru Continental House #13",
+    "city": "Bengaluru",
+    "cuisine": "Continental",
+    "rating": 4.1,
+    "delivery_time_mins": 37,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_054",
+    "name": "Bengaluru Street Food House #14",
+    "city": "Bengaluru",
+    "cuisine": "Street Food",
+    "rating": 3.8,
+    "delivery_time_mins": 40,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_055",
+    "name": "Bengaluru Biryani House #15",
+    "city": "Bengaluru",
+    "cuisine": "Biryani",
+    "rating": 4.4,
+    "delivery_time_mins": 33,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_056",
+    "name": "Bengaluru Desserts House #16",
+    "city": "Bengaluru",
+    "cuisine": "Desserts",
+    "rating": 3.8,
+    "delivery_time_mins": 35,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_057",
+    "name": "Bengaluru North Indian House #17",
+    "city": "Bengaluru",
+    "cuisine": "North Indian",
+    "rating": 3.6,
+    "delivery_time_mins": 30,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_058",
+    "name": "Bengaluru South Indian House #18",
+    "city": "Bengaluru",
+    "cuisine": "South Indian",
+    "rating": 4.8,
+    "delivery_time_mins": 31,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_059",
+    "name": "Bengaluru Hyderabadi House #19",
+    "city": "Bengaluru",
+    "cuisine": "Hyderabadi",
+    "rating": 3.7,
+    "delivery_time_mins": 34,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_060",
+    "name": "Bengaluru Chinese House #20",
+    "city": "Bengaluru",
+    "cuisine": "Chinese",
+    "rating": 4.2,
+    "delivery_time_mins": 45,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_061",
+    "name": "Hyderabad North Indian House #1",
+    "city": "Hyderabad",
+    "cuisine": "North Indian",
+    "rating": 4.1,
+    "delivery_time_mins": 44,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_062",
+    "name": "Hyderabad South Indian House #2",
+    "city": "Hyderabad",
+    "cuisine": "South Indian",
+    "rating": 4.3,
+    "delivery_time_mins": 40,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_063",
+    "name": "Hyderabad Hyderabadi House #3",
+    "city": "Hyderabad",
+    "cuisine": "Hyderabadi",
+    "rating": 4.5,
+    "delivery_time_mins": 48,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_064",
+    "name": "Hyderabad Chinese House #4",
+    "city": "Hyderabad",
+    "cuisine": "Chinese",
+    "rating": 4.5,
+    "delivery_time_mins": 38,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_065",
+    "name": "Hyderabad Continental House #5",
+    "city": "Hyderabad",
+    "cuisine": "Continental",
+    "rating": 3.8,
+    "delivery_time_mins": 33,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_066",
+    "name": "Hyderabad Street Food House #6",
+    "city": "Hyderabad",
+    "cuisine": "Street Food",
+    "rating": 4.6,
+    "delivery_time_mins": 35,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_067",
+    "name": "Hyderabad Biryani House #7",
+    "city": "Hyderabad",
+    "cuisine": "Biryani",
+    "rating": 4.4,
+    "delivery_time_mins": 20,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_068",
+    "name": "Hyderabad Desserts House #8",
+    "city": "Hyderabad",
+    "cuisine": "Desserts",
+    "rating": 4.7,
+    "delivery_time_mins": 21,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_069",
+    "name": "Hyderabad North Indian House #9",
+    "city": "Hyderabad",
+    "cuisine": "North Indian",
+    "rating": 3.6,
+    "delivery_time_mins": 26,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_070",
+    "name": "Hyderabad South Indian House #10",
+    "city": "Hyderabad",
+    "cuisine": "South Indian",
+    "rating": 4.2,
+    "delivery_time_mins": 35,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_071",
+    "name": "Hyderabad Hyderabadi House #11",
+    "city": "Hyderabad",
+    "cuisine": "Hyderabadi",
+    "rating": 4.5,
+    "delivery_time_mins": 49,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_072",
+    "name": "Hyderabad Chinese House #12",
+    "city": "Hyderabad",
+    "cuisine": "Chinese",
+    "rating": 4.5,
+    "delivery_time_mins": 50,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_073",
+    "name": "Hyderabad Continental House #13",
+    "city": "Hyderabad",
+    "cuisine": "Continental",
+    "rating": 4.0,
+    "delivery_time_mins": 49,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_074",
+    "name": "Hyderabad Street Food House #14",
+    "city": "Hyderabad",
+    "cuisine": "Street Food",
+    "rating": 4.6,
+    "delivery_time_mins": 20,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_075",
+    "name": "Hyderabad Biryani House #15",
+    "city": "Hyderabad",
+    "cuisine": "Biryani",
+    "rating": 3.8,
+    "delivery_time_mins": 46,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_076",
+    "name": "Hyderabad Desserts House #16",
+    "city": "Hyderabad",
+    "cuisine": "Desserts",
+    "rating": 4.0,
+    "delivery_time_mins": 37,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_077",
+    "name": "Hyderabad North Indian House #17",
+    "city": "Hyderabad",
+    "cuisine": "North Indian",
+    "rating": 4.0,
+    "delivery_time_mins": 50,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_078",
+    "name": "Hyderabad South Indian House #18",
+    "city": "Hyderabad",
+    "cuisine": "South Indian",
+    "rating": 3.7,
+    "delivery_time_mins": 27,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_079",
+    "name": "Hyderabad Hyderabadi House #19",
+    "city": "Hyderabad",
+    "cuisine": "Hyderabadi",
+    "rating": 3.6,
+    "delivery_time_mins": 50,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_080",
+    "name": "Hyderabad Chinese House #20",
+    "city": "Hyderabad",
+    "cuisine": "Chinese",
+    "rating": 3.7,
+    "delivery_time_mins": 37,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_081",
+    "name": "Chennai North Indian House #1",
+    "city": "Chennai",
+    "cuisine": "North Indian",
+    "rating": 4.3,
+    "delivery_time_mins": 21,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_082",
+    "name": "Chennai South Indian House #2",
+    "city": "Chennai",
+    "cuisine": "South Indian",
+    "rating": 4.2,
+    "delivery_time_mins": 20,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_083",
+    "name": "Chennai Hyderabadi House #3",
+    "city": "Chennai",
+    "cuisine": "Hyderabadi",
+    "rating": 4.3,
+    "delivery_time_mins": 42,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_084",
+    "name": "Chennai Chinese House #4",
+    "city": "Chennai",
+    "cuisine": "Chinese",
+    "rating": 4.8,
+    "delivery_time_mins": 30,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_085",
+    "name": "Chennai Continental House #5",
+    "city": "Chennai",
+    "cuisine": "Continental",
+    "rating": 4.8,
+    "delivery_time_mins": 32,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_086",
+    "name": "Chennai Street Food House #6",
+    "city": "Chennai",
+    "cuisine": "Street Food",
+    "rating": 4.4,
+    "delivery_time_mins": 21,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_087",
+    "name": "Chennai Biryani House #7",
+    "city": "Chennai",
+    "cuisine": "Biryani",
+    "rating": 4.8,
+    "delivery_time_mins": 21,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_088",
+    "name": "Chennai Desserts House #8",
+    "city": "Chennai",
+    "cuisine": "Desserts",
+    "rating": 4.4,
+    "delivery_time_mins": 42,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_089",
+    "name": "Chennai North Indian House #9",
+    "city": "Chennai",
+    "cuisine": "North Indian",
+    "rating": 4.6,
+    "delivery_time_mins": 50,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_090",
+    "name": "Chennai South Indian House #10",
+    "city": "Chennai",
+    "cuisine": "South Indian",
+    "rating": 4.2,
+    "delivery_time_mins": 39,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_091",
+    "name": "Chennai Hyderabadi House #11",
+    "city": "Chennai",
+    "cuisine": "Hyderabadi",
+    "rating": 4.7,
+    "delivery_time_mins": 34,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_092",
+    "name": "Chennai Chinese House #12",
+    "city": "Chennai",
+    "cuisine": "Chinese",
+    "rating": 3.7,
+    "delivery_time_mins": 31,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_093",
+    "name": "Chennai Continental House #13",
+    "city": "Chennai",
+    "cuisine": "Continental",
+    "rating": 3.8,
+    "delivery_time_mins": 27,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_094",
+    "name": "Chennai Street Food House #14",
+    "city": "Chennai",
+    "cuisine": "Street Food",
+    "rating": 3.6,
+    "delivery_time_mins": 39,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_095",
+    "name": "Chennai Biryani House #15",
+    "city": "Chennai",
+    "cuisine": "Biryani",
+    "rating": 4.0,
+    "delivery_time_mins": 37,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_096",
+    "name": "Chennai Desserts House #16",
+    "city": "Chennai",
+    "cuisine": "Desserts",
+    "rating": 4.3,
+    "delivery_time_mins": 50,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_097",
+    "name": "Chennai North Indian House #17",
+    "city": "Chennai",
+    "cuisine": "North Indian",
+    "rating": 3.9,
+    "delivery_time_mins": 26,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_098",
+    "name": "Chennai South Indian House #18",
+    "city": "Chennai",
+    "cuisine": "South Indian",
+    "rating": 3.7,
+    "delivery_time_mins": 43,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_099",
+    "name": "Chennai Hyderabadi House #19",
+    "city": "Chennai",
+    "cuisine": "Hyderabadi",
+    "rating": 4.3,
+    "delivery_time_mins": 50,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_100",
+    "name": "Chennai Chinese House #20",
+    "city": "Chennai",
+    "cuisine": "Chinese",
+    "rating": 3.6,
+    "delivery_time_mins": 36,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_101",
+    "name": "Pune North Indian House #1",
+    "city": "Pune",
+    "cuisine": "North Indian",
+    "rating": 3.8,
+    "delivery_time_mins": 26,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_102",
+    "name": "Pune South Indian House #2",
+    "city": "Pune",
+    "cuisine": "South Indian",
+    "rating": 3.7,
+    "delivery_time_mins": 47,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_103",
+    "name": "Pune Hyderabadi House #3",
+    "city": "Pune",
+    "cuisine": "Hyderabadi",
+    "rating": 4.0,
+    "delivery_time_mins": 38,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_104",
+    "name": "Pune Chinese House #4",
+    "city": "Pune",
+    "cuisine": "Chinese",
+    "rating": 3.9,
+    "delivery_time_mins": 37,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_105",
+    "name": "Pune Continental House #5",
+    "city": "Pune",
+    "cuisine": "Continental",
+    "rating": 3.7,
+    "delivery_time_mins": 22,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_106",
+    "name": "Pune Street Food House #6",
+    "city": "Pune",
+    "cuisine": "Street Food",
+    "rating": 4.3,
+    "delivery_time_mins": 41,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_107",
+    "name": "Pune Biryani House #7",
+    "city": "Pune",
+    "cuisine": "Biryani",
+    "rating": 3.7,
+    "delivery_time_mins": 29,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_108",
+    "name": "Pune Desserts House #8",
+    "city": "Pune",
+    "cuisine": "Desserts",
+    "rating": 4.1,
+    "delivery_time_mins": 46,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_109",
+    "name": "Pune North Indian House #9",
+    "city": "Pune",
+    "cuisine": "North Indian",
+    "rating": 4.2,
+    "delivery_time_mins": 39,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_110",
+    "name": "Pune South Indian House #10",
+    "city": "Pune",
+    "cuisine": "South Indian",
+    "rating": 3.9,
+    "delivery_time_mins": 36,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_111",
+    "name": "Pune Hyderabadi House #11",
+    "city": "Pune",
+    "cuisine": "Hyderabadi",
+    "rating": 4.6,
+    "delivery_time_mins": 36,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_112",
+    "name": "Pune Chinese House #12",
+    "city": "Pune",
+    "cuisine": "Chinese",
+    "rating": 4.6,
+    "delivery_time_mins": 40,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_113",
+    "name": "Pune Continental House #13",
+    "city": "Pune",
+    "cuisine": "Continental",
+    "rating": 3.9,
+    "delivery_time_mins": 47,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_114",
+    "name": "Pune Street Food House #14",
+    "city": "Pune",
+    "cuisine": "Street Food",
+    "rating": 4.1,
+    "delivery_time_mins": 24,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_115",
+    "name": "Pune Biryani House #15",
+    "city": "Pune",
+    "cuisine": "Biryani",
+    "rating": 3.8,
+    "delivery_time_mins": 46,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_116",
+    "name": "Pune Desserts House #16",
+    "city": "Pune",
+    "cuisine": "Desserts",
+    "rating": 4.3,
+    "delivery_time_mins": 38,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_117",
+    "name": "Pune North Indian House #17",
+    "city": "Pune",
+    "cuisine": "North Indian",
+    "rating": 4.4,
+    "delivery_time_mins": 25,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_118",
+    "name": "Pune South Indian House #18",
+    "city": "Pune",
+    "cuisine": "South Indian",
+    "rating": 3.9,
+    "delivery_time_mins": 42,
+    "is_pure_veg": false
+  },
+  {
+    "id": "rest_119",
+    "name": "Pune Hyderabadi House #19",
+    "city": "Pune",
+    "cuisine": "Hyderabadi",
+    "rating": 4.4,
+    "delivery_time_mins": 42,
+    "is_pure_veg": true
+  },
+  {
+    "id": "rest_120",
+    "name": "Pune Chinese House #20",
+    "city": "Pune",
+    "cuisine": "Chinese",
+    "rating": 4.8,
+    "delivery_time_mins": 25,
+    "is_pure_veg": false
+  }
+]
