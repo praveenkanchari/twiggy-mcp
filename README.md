@@ -1,4 +1,4 @@
-# Twiggy MCP Project (Repaired)
+# Twiggy MCP Project
 
 Persistent, authenticated, guardrail-enforced food ordering platform using FastAPI, SQLite, Official Python MCP SDK (Streamable HTTP), and Google Gemini (`google-genai`) with deterministic fallback.
 
